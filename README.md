@@ -98,7 +98,9 @@ This fine-tunes MobileNetV2's classifier head and saves the result as `crop_dise
 - Prabrisha Basu
 
 2nd Year B.Sc. (Honours) Microbiology
+
 Postgraduate and Research Department of Microbiology
+
 St. Xavier's College (Autonomous), Kolkata
 
 Built for BITM ECE Tech-A-Thon — Agro-Tech Problem Statement 1.
