@@ -47,7 +47,7 @@ Upload a leaf photo â†’ a fine-tuned MobileNetV2 model classifies the disease â†
 
 1. Clone the repo and move into it:
    ```bash
-   git clone <your-repo-url>
+   git clone <Streamlit-BITM-ECE-Tech-A-Thon-5.0>
    cd <repo-folder>
    ```
 
