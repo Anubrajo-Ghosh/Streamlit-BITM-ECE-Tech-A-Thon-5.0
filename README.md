@@ -90,7 +90,7 @@ This fine-tunes MobileNetV2's classifier head and saves the result as `crop_dise
 - SMS-based remedy delivery for farmers without smartphones
 - Farmer login with per-user history
 
-## Team
+## **Team**
 
 **Team Binary Biologists**
 
