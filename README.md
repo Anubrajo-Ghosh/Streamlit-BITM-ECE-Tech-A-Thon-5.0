@@ -14,7 +14,7 @@ Upload a leaf photo → a fine-tuned MobileNetV2 model classifies the disease �
 
 ## Features
 
-- 📸 Simple browser-based image upload — no installation needed
+- 📸 Simple browser-based image upload
 - 🧠 Disease classification via a fine-tuned MobileNetV2 (transfer learning)
 - 🔢 Top-3 predictions with confidence scores when the model is unsure
 - ⚠️ Low-confidence warning to prompt a clearer photo
@@ -76,13 +76,15 @@ A `history.db` SQLite file is created automatically on first run to store your u
 
 ## Training Your Own Model
 
-`train.py` expects a dataset folder structured for `torchvision.datasets.ImageFolder` (one subfolder per class, e.g. `dataset/Potato_Early_Blight/`, `dataset/Potato_Late_Blight/`, `dataset/Potato_Healthy/`). Update `DATA_DIR` in `train.py` to point to your dataset, then run:
+`train.py` expects a dataset folder structured for `torchvision.datasets.ImageFolder` (one subfolder per class, e.g. `dataset/Potato___Early_blight/`, `dataset/Potato___Late_blight/`, `dataset/Potato___healthy/`). Update `DATA_DIR` in `train.py` to point to your dataset, then run:
 
 ```bash
 python train.py
 ```
 
 This fine-tunes MobileNetV2's classifier head and saves the result as `potato_model.pth`.
+
+The included `potato_model.pth` was trained with an earlier 80/20 split. The current script uses a stratified 70/15/15 split.
 
 ## Limitations
 
@@ -93,7 +95,6 @@ This fine-tunes MobileNetV2's classifier head and saves the result as `potato_mo
 ## Future Scope
 
 - Add a "not a potato leaf" class
-
 - Expand beyond potato to 3–5+ crop classes using the full PlantVillage dataset
 - On-device / offline inference for low-connectivity villages
 - SMS-based remedy delivery for farmers without smartphones
