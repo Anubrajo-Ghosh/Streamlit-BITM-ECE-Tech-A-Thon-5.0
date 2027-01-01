@@ -38,7 +38,7 @@ Upload a leaf photo → a fine-tuned MobileNetV2 model classifies the disease �
 .
 ├── app.py                    # Streamlit web app
 ├── train.py                  # Model training script
-├── potato_model.pth    # Trained model weights
+├── potato_model.pth          # Trained model weights
 ├── classes.json              # Class labels
 ├── requirements.txt          # Python dependencies
 └── README.md
