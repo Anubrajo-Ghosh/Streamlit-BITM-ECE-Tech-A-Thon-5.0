@@ -78,6 +78,8 @@ A `history.db` SQLite file is created automatically on first run to store your u
 
 ## Training Your Own Model
 
+**Dataset:** [PlantVillage Potato Disease Dataset (Kaggle)](https://www.kaggle.com/datasets/aarishasifkhan/plantvillage-potato-disease-dataset)
+
 `train.py` expects a dataset folder structured for `torchvision.datasets.ImageFolder` (one subfolder per class, e.g. `dataset/Potato___Early_blight/`, `dataset/Potato___Late_blight/`, `dataset/Potato___healthy/`). Update `DATA_DIR` in `train.py` to point to your dataset, then run:
 
 ```bash
