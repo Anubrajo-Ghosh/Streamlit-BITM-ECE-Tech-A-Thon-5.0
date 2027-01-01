@@ -4,7 +4,7 @@ An AI-powered web app that lets a farmer upload a photo of a leaf and instantly 
 
 Built for **BITM ECE Tech-A-Thon 5.0** — Agro-Tech Problem Statement 1: *Crop Disease Detection Web App for Farmers*.
 
-**Live demo:** [https://agroscan-bitm-ece-tech-a-thon-5.streamlit.app/](https://agroscan-bitm-ece-tech-a-thon-5.streamlit.app)
+**Live demo:** https://agroscan-bitm-ece-tech-a-thon-5.streamlit.app
 
 ## Problem
 
